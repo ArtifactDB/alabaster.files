@@ -35,11 +35,9 @@
 #' @aliases readBamFileReference
 #' @aliases BamWrapper
 #' @aliases BamWrapper-class
-#' @aliases stageObject,BamWrapper-method
 #' @aliases loadBamWrapper
 #' @aliases BamIndexWrapper
 #' @aliases BamIndexWrapper-class
-#' @aliases stageObject,BamIndexWrapper-method
 #' @aliases loadBamIndexWrapper
 #' @export
 BamFileReference <- function(path, index=NULL) {

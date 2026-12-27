@@ -13,20 +13,20 @@ Depends:
     alabaster.base,
 Imports:
     methods,
-    S4Vectors,
-    BiocGenerics,
-    Rsamtools
+    BiocGenerics
 Suggests:
     BiocStyle,
     rmarkdown,
     knitr,
     testthat,
+    S4Vectors,
     VariantAnnotation,
     rtracklayer,
-    Biostrings
+    Biostrings,
+    Rsamtools
 VignetteBuilder: knitr
 biocViews:
     DataRepresentation,
     DataImport
 Encoding: UTF-8
-Config/roxygen2/version: 8.1.0
+Config/roxygen2/version: 8.1.2

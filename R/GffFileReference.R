@@ -68,7 +68,6 @@ setMethod("saveObject", "GffFileReference", function(x, path, ...) {
 })
 
 #' @export
-#' @importFrom alabaster.base .restoreMetadata acquireMetadata acquireFile .loadObject
 readGffFileReference <- function(path, metadata, ...) {
     format <- metadata$gff_file$format
     if (!isTRUE(metadata$gff_file$indexed)) {

@@ -8,11 +8,9 @@
 \alias{readBamFileReference}
 \alias{BamWrapper}
 \alias{BamWrapper-class}
-\alias{stageObject,BamWrapper-method}
 \alias{loadBamWrapper}
 \alias{BamIndexWrapper}
 \alias{BamIndexWrapper-class}
-\alias{stageObject,BamIndexWrapper-method}
 \alias{loadBamIndexWrapper}
 \title{Reference to a BAM file}
 \usage{
